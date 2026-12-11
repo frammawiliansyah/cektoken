@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>CekToken: check a Solana token before you buy</title>
+    <meta name="description" content="Paste a Solana token and get a plain answer: can you sell it again, who owns it, and what the creator can still do." />
+    <meta property="og:title" content="CekToken: check a Solana token before you buy" />
+    <meta property="og:description" content="A plain answer in a few seconds. No charts to decode." />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="blob one"></div>
+    <div class="blob two"></div>
+    <div class="blob three"></div>
+
+    <header class="top">
+      <a class="brand" href="/" id="home"><img src="/icon.svg" alt="" width="36" height="36" />CekToken</a>
+      <div class="lang" role="group" aria-label="Language">
+        <button data-lang="en">EN</button>
+        <button data-lang="id">ID</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <h1 data-t="headline"></h1>
+        <p data-t="sub"></p>
+      </section>
+
+      <form class="search" id="form" autocomplete="off">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" /></svg>
+        <input id="query" type="text" spellcheck="false" autocapitalize="off" />
+        <button type="submit" data-t="check"></button>
+        <div class="suggest" id="suggest" hidden></div>
+      </form>
+
+      <section id="home-extra">
+        <p class="label" data-t="trending"></p>
+        <div class="chips" id="trending"></div>
+        <div class="how">
+          <article><span>1</span><h3 data-t="how1"></h3><p data-t="how1b"></p></article>
+          <article><span>2</span><h3 data-t="how2"></h3><p data-t="how2b"></p></article>
+          <article><span>3</span><h3 data-t="how3"></h3><p data-t="how3b"></p></article>
+        </div>
+      </section>
+
+      <section id="result" aria-live="polite"></section>
+    </main>
+
+    <footer>
+      <p data-t="disclaimer"></p>
+      <p>
+        <a href="https://www.coingecko.com?utm_source=cektoken&utm_medium=referral" target="_blank" rel="noopener">Data powered by CoinGecko</a>
+        &middot;
+        <a href="https://github.com/frammawiliansyah/cektoken" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
