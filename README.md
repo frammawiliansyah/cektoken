@@ -74,6 +74,14 @@ node --env-file=.env server.mjs
 
 Open http://127.0.0.1:8788
 
+## Deploy
+
+The live server runs on AWS Lambda behind CloudFront. The API key is read from SSM Parameter Store (`/coingecko/api-key`). With AWS CLI access, update the code with:
+
+```
+./deploy.sh
+```
+
 ## Tests
 
 ```bash

@@ -171,4 +171,4 @@ export const server = createServer(async (req, res) => {
   }
 })
 
-server.listen(PORT, HOST, () => console.log(`CekToken on http://${HOST}:${PORT}`))
+if (!process.env.AWS_LAMBDA_FUNCTION_NAME) server.listen(PORT, HOST, () => console.log(`CekToken on http://${HOST}:${PORT}`))
